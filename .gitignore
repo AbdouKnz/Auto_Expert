@@ -1,0 +1,34 @@
+# ---- Whitelist: only these entries are tracked -------------------------
+/*
+!/.gitignore
+!/README.md
+!/Backend/
+!/Frontend/
+!/Prolog/
+
+# ---- Ignored inside the kept folders -----------------------------------
+
+# Frontend dependencies - never committed
+**/node_modules/
+
+# Backend Python virtualenv - never committed
+**/venv/
+
+**/__pycache__/
+**/.pytest_cache/
+
+# Vite build output
+Frontend/dist/
+
+*.pyc
+*.pyo
+
+# ---- Local secrets / env ----------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ---- OS noise ----------------------------------------------------------
+.DS_Store
+Thumbs.db
+vscode/

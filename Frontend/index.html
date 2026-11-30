@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Auto Expert</title>
+    <script>
+      ;(function () {
+        try {
+          var choix = localStorage.getItem('autoexpert-theme')
+          var sombre =
+            choix === 'dark' ||
+            (choix !== 'light' &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches)
+          document.documentElement.classList.toggle('dark', sombre)
+        } catch (erreur) {
+          // Stockage indisponible : thème clair par défaut.
+        }
+      })()
+    </script>
+    <script>
+      ;(function () {
+        try {
+          var langue = localStorage.getItem('autoexpert-langue')
+          if (langue === 'en' || langue === 'fr') {
+            document.documentElement.lang = langue
+          } else {
+            var nav = (window.navigator.language || '').toLowerCase()
+            document.documentElement.lang = nav.startsWith('en') ? 'en' : 'fr'
+          }
+        } catch (e) {
+          // Stockage indisponible : langue française par défaut.
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
