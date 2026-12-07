@@ -1765,7 +1765,7 @@ composant_panne(batterie_dechargee, batterie).
 controle(batterie_dechargee, 'Mesurer la tension de repos et la chute de tension au demarrage.').
 prevention(batterie_dechargee, 'Controler la batterie et les bornes a chaque entretien.').
 piece(batterie_dechargee, 'Batterie 12 V').
-cout(batterie_dechargee, '80-180 EUR').  duree(batterie_dechargee, '30 min').
+cout(batterie_dechargee, '80-180 TND').  duree(batterie_dechargee, '30 min').
 panne_associee(batterie_dechargee, batterie_faible).
 
 categorie_panne(batterie_faible, electrique).
@@ -1773,7 +1773,7 @@ composant_panne(batterie_faible, batterie).
 controle(batterie_faible, 'Test de charge sous contrainte et controle des connexions.').
 prevention(batterie_faible, 'Eviter les courts trajets repetes et les consommateurs inutiles.').
 piece(batterie_faible, 'Batterie 12 V').
-cout(batterie_faible, '90-190 EUR').  duree(batterie_faible, '30 min').
+cout(batterie_faible, '90-190 TND').  duree(batterie_faible, '30 min').
 panne_associee(batterie_faible, alternateur_defectueux).
 
 categorie_panne(alternateur_defectueux, electrique).
@@ -1781,7 +1781,7 @@ composant_panne(alternateur_defectueux, alternateur).
 controle(alternateur_defectueux, 'Mesurer la tension de charge moteur tournant.').
 prevention(alternateur_defectueux, 'Controler la courroie et la tension de charge.').
 piece(alternateur_defectueux, 'Alternateur').
-cout(alternateur_defectueux, '250-600 EUR').  duree(alternateur_defectueux, '1 h 30').
+cout(alternateur_defectueux, '250-600 TND').  duree(alternateur_defectueux, '1 h 30').
 panne_associee(alternateur_defectueux, batterie_dechargee).
 
 categorie_panne(demarreur_defectueux, electrique).
@@ -1789,7 +1789,7 @@ composant_panne(demarreur_defectueux, demarreur).
 controle(demarreur_defectueux, 'Tester le courant de demarrage et le relais.').
 prevention(demarreur_defectueux, 'Ne pas maintenir le demarreur en action inutilement.').
 piece(demarreur_defectueux, 'Demarreur').
-cout(demarreur_defectueux, '200-450 EUR').  duree(demarreur_defectueux, '1 h 30').
+cout(demarreur_defectueux, '200-450 TND').  duree(demarreur_defectueux, '1 h 30').
 panne_associee(demarreur_defectueux, probleme_connexion_batterie).
 
 categorie_panne(probleme_connexion_batterie, electrique).
@@ -1798,7 +1798,7 @@ composant_panne(probleme_connexion_batterie, batterie).
 controle(probleme_connexion_batterie, 'Mesurer la chute de tension entre la borne et le demarreur.').
 prevention(probleme_connexion_batterie, 'Nettoyer les bornes et les proteger de la corrosion.').
 piece(probleme_connexion_batterie, 'Borne et cable de masse').
-cout(probleme_connexion_batterie, '20-80 EUR').  duree(probleme_connexion_batterie, '30 min').
+cout(probleme_connexion_batterie, '20-80 TND').  duree(probleme_connexion_batterie, '30 min').
 panne_associee(probleme_connexion_batterie, demarreur_defectueux).
 
 categorie_panne(eclairage_deficient, electrique).
@@ -1807,7 +1807,7 @@ composant_panne(eclairage_deficient, phare).
 controle(eclairage_deficient, 'Verifier la tension aux ampoules et l etat du circuit.').
 prevention(eclairage_deficient, 'Remplacer les ampoules par paire.').
 piece(eclairage_deficient, 'Ampoules et relais').
-cout(eclairage_deficient, '15-70 EUR').  duree(eclairage_deficient, '30 min').
+cout(eclairage_deficient, '15-70 TND').  duree(eclairage_deficient, '30 min').
 panne_associee(eclairage_deficient, alternateur_defectueux).
 
 categorie_panne(phares_grilles, electrique).
@@ -1815,7 +1815,7 @@ composant_panne(phares_grilles, phare).
 controle(phares_grilles, 'Controler la transparence des optiques et le reglage des feux.').
 prevention(phares_grilles, 'Polir les optiques et eviter les produits abrasifs.').
 piece(phares_grilles, 'Optique de phare').
-cout(phares_grilles, '60-250 EUR').  duree(phares_grilles, '1 h').
+cout(phares_grilles, '60-250 TND').  duree(phares_grilles, '1 h').
 panne_associee(phares_grilles, eclairage_deficient).
 
 categorie_panne(consommateur_fantome, electrique).
@@ -1824,7 +1824,7 @@ composant_panne(consommateur_fantome, batterie).
 controle(consommateur_fantome, 'Mesurer le courant de repos puis isoler le circuit en defaut.').
 prevention(consommateur_fantome, 'Couper les accessoires avant l arret du moteur.').
 piece(consommateur_fantome, 'Relais ou module fautif').
-cout(consommateur_fantome, '40-150 EUR').  duree(consommateur_fantome, '1 h 30').
+cout(consommateur_fantome, '40-150 TND').  duree(consommateur_fantome, '1 h 30').
 panne_associee(consommateur_fantome, batterie_faible).
 
 categorie_panne(alternateur_bruyant, electrique).
@@ -1832,7 +1832,7 @@ composant_panne(alternateur_bruyant, alternateur).
 controle(alternateur_bruyant, 'Controler les roulements et l alignement de la courroie.').
 prevention(alternateur_bruyant, 'Remplacer la courroie aux intervalles prevus.').
 piece(alternateur_bruyant, 'Roulement et courroie').
-cout(alternateur_bruyant, '80-300 EUR').  duree(alternateur_bruyant, '1 h').
+cout(alternateur_bruyant, '80-300 TND').  duree(alternateur_bruyant, '1 h').
 panne_associee(alternateur_bruyant, alternateur_defectueux).
 
 categorie_panne(circuit_fusible_defectueux, electrique).
@@ -1841,7 +1841,7 @@ composant_panne(circuit_fusible_defectueux, faisceau_electrique).
 controle(circuit_fusible_defectueux, 'Rechercher le court-circuit puis tester le circuit protege.').
 prevention(circuit_fusible_defectueux, 'Ne pas surcharger les circuits ni changer le calibre des fusibles.').
 piece(circuit_fusible_defectueux, 'Fusible et porte-fusible').
-cout(circuit_fusible_defectueux, '10-60 EUR').  duree(circuit_fusible_defectueux, '30 min').
+cout(circuit_fusible_defectueux, '10-60 TND').  duree(circuit_fusible_defectueux, '30 min').
 panne_associee(circuit_fusible_defectueux, eclairage_deficient).
 
 % --- Moteur et allumage ---
@@ -1851,7 +1851,7 @@ composant_panne(bougies_defectueuses, bougies).
 controle(bougies_defectueuses, 'Demonter et examiner les bougies, mesurer l ecartement.').
 prevention(bougies_defectueuses, 'Remplacer les bougies selon le kilometrage preconise.').
 piece(bougies_defectueuses, 'Jeu de bougies').
-cout(bougies_defectueuses, '40-120 EUR').  duree(bougies_defectueuses, '45 min').
+cout(bougies_defectueuses, '40-120 TND').  duree(bougies_defectueuses, '45 min').
 panne_associee(bougies_defectueuses, probleme_allumage).
 
 categorie_panne(probleme_allumage, moteur).
@@ -1860,7 +1860,7 @@ composant_panne(probleme_allumage, bougies).
 controle(probleme_allumage, 'Controler l avance et la qualite de l etincelle.').
 prevention(probleme_allumage, 'Entretenir le circuit d allumage a chaque revision.').
 piece(probleme_allumage, 'Kit d allumage').
-cout(probleme_allumage, '80-250 EUR').  duree(probleme_allumage, '1 h').
+cout(probleme_allumage, '80-250 TND').  duree(probleme_allumage, '1 h').
 panne_associee(probleme_allumage, bobine_allumage_defectueuse).
 
 categorie_panne(bobine_allumage_defectueuse, moteur).
@@ -1868,7 +1868,7 @@ composant_panne(bobine_allumage_defectueuse, bobine_allumage).
 controle(bobine_allumage_defectueuse, 'Tester la resistance et la commande des bobines.').
 prevention(bobine_allumage_defectueuse, 'Eviter les projections d eau sur le circuit d allumage.').
 piece(bobine_allumage_defectueuse, 'Bobine d allumage').
-cout(bobine_allumage_defectueuse, '60-200 EUR').  duree(bobine_allumage_defectueuse, '45 min').
+cout(bobine_allumage_defectueuse, '60-200 TND').  duree(bobine_allumage_defectueuse, '45 min').
 panne_associee(bobine_allumage_defectueuse, probleme_allumage).
 
 categorie_panne(probleme_joint_culasse, moteur).
@@ -1877,7 +1877,7 @@ composant_panne(probleme_joint_culasse, culasse).
 controle(probleme_joint_culasse, 'Test de compression et analyse des gaz dans le liquide.').
 prevention(probleme_joint_culasse, 'Surveiller la temperature et le niveau de liquide.').
 piece(probleme_joint_culasse, 'Joint de culasse').
-cout(probleme_joint_culasse, '800-2000 EUR').  duree(probleme_joint_culasse, '8 h').
+cout(probleme_joint_culasse, '800-2000 TND').  duree(probleme_joint_culasse, '8 h').
 panne_associee(probleme_joint_culasse, culasse_fissuree).
 
 categorie_panne(usure_segments_moteur, moteur).
@@ -1886,7 +1886,7 @@ composant_panne(usure_segments_moteur, moteur).
 controle(usure_segments_moteur, 'Mesurer la compression et la consommation d huile.').
 prevention(usure_segments_moteur, 'Respecter les vidanges et eviter les hauts regimes a froid.').
 piece(usure_segments_moteur, 'Segments et joints').
-cout(usure_segments_moteur, '1200-3000 EUR').  duree(usure_segments_moteur, '12 h').
+cout(usure_segments_moteur, '1200-3000 TND').  duree(usure_segments_moteur, '12 h').
 panne_associee(usure_segments_moteur, usure_arbre_a_cames).
 
 categorie_panne(probleme_lubrification, moteur).
@@ -1894,7 +1894,7 @@ composant_panne(probleme_lubrification, moteur).
 controle(probleme_lubrification, 'Mesurer la pression d huile et rechercher les fuites.').
 prevention(probleme_lubrification, 'Controler le niveau et remplacer le filtre a huile.').
 piece(probleme_lubrification, 'Filtre a huile et joint').
-cout(probleme_lubrification, '60-200 EUR').  duree(probleme_lubrification, '45 min').
+cout(probleme_lubrification, '60-200 TND').  duree(probleme_lubrification, '45 min').
 panne_associee(probleme_lubrification, usure_segments_moteur).
 
 categorie_panne(probleme_reglage_moteur, moteur).
@@ -1903,7 +1903,7 @@ composant_panne(probleme_reglage_moteur, moteur).
 controle(probleme_reglage_moteur, 'Lire les valeurs en temps reel et controler les reglages.').
 prevention(probleme_reglage_moteur, 'Faire les revisions et utiliser le carburant preconise.').
 piece(probleme_reglage_moteur, 'Aucune piece').
-cout(probleme_reglage_moteur, '60-150 EUR').  duree(probleme_reglage_moteur, '1 h').
+cout(probleme_reglage_moteur, '60-150 TND').  duree(probleme_reglage_moteur, '1 h').
 panne_associee(probleme_reglage_moteur, calage_moteur_aleatoire).
 
 categorie_panne(injecteurs_defectueux, moteur).
@@ -1911,7 +1911,7 @@ composant_panne(injecteurs_defectueux, injecteurs).
 controle(injecteurs_defectueux, 'Tester le debit et la pulverisation des injecteurs.').
 prevention(injecteurs_defectueux, 'Remplacer le filtre a carburant regulierement.').
 piece(injecteurs_defectueux, 'Injecteurs').
-cout(injecteurs_defectueux, '400-1200 EUR').  duree(injecteurs_defectueux, '4 h').
+cout(injecteurs_defectueux, '400-1200 TND').  duree(injecteurs_defectueux, '4 h').
 panne_associee(injecteurs_defectueux, injection_encrassee).
 
 categorie_panne(usure_chaine_distribution, moteur).
@@ -1919,7 +1919,7 @@ composant_panne(usure_chaine_distribution, chaine_distribution).
 controle(usure_chaine_distribution, 'Controler le tendeur et le calage de la distribution.').
 prevention(usure_chaine_distribution, 'Remplacer le kit distribution selon le preconise.').
 piece(usure_chaine_distribution, 'Kit de distribution').
-cout(usure_chaine_distribution, '500-1000 EUR').  duree(usure_chaine_distribution, '6 h').
+cout(usure_chaine_distribution, '500-1000 TND').  duree(usure_chaine_distribution, '6 h').
 panne_associee(usure_chaine_distribution, usure_arbre_a_cames).
 
 categorie_panne(soupapes_usees, moteur).
@@ -1928,7 +1928,7 @@ composant_panne(soupapes_usees, culasse).
 controle(soupapes_usees, 'Test d étanchéité et examen des sieges de soupapes.').
 prevention(soupapes_usees, 'Respecter le jeu aux soupapes et les vidanges.').
 piece(soupapes_usees, 'Soupapes et joints').
-cout(soupapes_usees, '700-1800 EUR').  duree(soupapes_usees, '10 h').
+cout(soupapes_usees, '700-1800 TND').  duree(soupapes_usees, '10 h').
 panne_associee(soupapes_usees, usure_chaine_distribution).
 
 categorie_panne(poussoirs_hydrauliques_bruyants, moteur).
@@ -1936,7 +1936,7 @@ composant_panne(poussoirs_hydrauliques_bruyants, poussoirs_hydrauliques).
 controle(poussoirs_hydrauliques_bruyants, 'Ecouter le haut moteur et controler la pression d huile.').
 prevention(poussoirs_hydrauliques_bruyants, 'Utiliser l huile preconisee et la remplacer a temps.').
 piece(poussoirs_hydrauliques_bruyants, 'Poussoirs hydrauliques').
-cout(poussoirs_hydrauliques_bruyants, '300-800 EUR').  duree(poussoirs_hydrauliques_bruyants, '3 h').
+cout(poussoirs_hydrauliques_bruyants, '300-800 TND').  duree(poussoirs_hydrauliques_bruyants, '3 h').
 panne_associee(poussoirs_hydrauliques_bruyants, probleme_lubrification).
 
 categorie_panne(support_moteur_use, moteur).
@@ -1944,7 +1944,7 @@ composant_panne(support_moteur_use, support_moteur).
 controle(support_moteur_use, 'Controler le jeu du support et les vibrations au ralenti.').
 prevention(support_moteur_use, 'Eviter les demarrages brutaux et les surcharges.').
 piece(support_moteur_use, 'Support moteur').
-cout(support_moteur_use, '100-300 EUR').  duree(support_moteur_use, '2 h').
+cout(support_moteur_use, '100-300 TND').  duree(support_moteur_use, '2 h').
 panne_associee(support_moteur_use, probleme_reglage_moteur).
 
 categorie_panne(usure_arbre_a_cames, moteur).
@@ -1952,7 +1952,7 @@ composant_panne(usure_arbre_a_cames, arbre_a_cames).
 controle(usure_arbre_a_cames, 'Mesurer les cames et le jeu aux poussoirs.').
 prevention(usure_arbre_a_cames, 'Entretien regulier et huile adaptee.').
 piece(usure_arbre_a_cames, 'Arbre a cames').
-cout(usure_arbre_a_cames, '600-1500 EUR').  duree(usure_arbre_a_cames, '8 h').
+cout(usure_arbre_a_cames, '600-1500 TND').  duree(usure_arbre_a_cames, '8 h').
 panne_associee(usure_arbre_a_cames, soupapes_usees).
 
 categorie_panne(culasse_fissuree, moteur).
@@ -1960,7 +1960,7 @@ composant_panne(culasse_fissuree, culasse).
 controle(culasse_fissuree, 'Epreuve d étanchéité de la culasse.').
 prevention(culasse_fissuree, 'Ne jamais rouler en surchauffe.').
 piece(culasse_fissuree, 'Culasse').
-cout(culasse_fissuree, '1200-2500 EUR').  duree(culasse_fissuree, '10 h').
+cout(culasse_fissuree, '1200-2500 TND').  duree(culasse_fissuree, '10 h').
 panne_associee(culasse_fissuree, probleme_joint_culasse).
 
 categorie_panne(calage_moteur_aleatoire, moteur).
@@ -1969,7 +1969,7 @@ composant_panne(calage_moteur_aleatoire, capteur).
 controle(calage_moteur_aleatoire, 'Lire les defauts intermittents et controler les capteurs.').
 prevention(calage_moteur_aleatoire, 'Controler le circuit d allumage et la qualite du carburant.').
 piece(calage_moteur_aleatoire, 'Capteur ou relais').
-cout(calage_moteur_aleatoire, '80-300 EUR').  duree(calage_moteur_aleatoire, '1 h 30').
+cout(calage_moteur_aleatoire, '80-300 TND').  duree(calage_moteur_aleatoire, '1 h 30').
 panne_associee(calage_moteur_aleatoire, probleme_allumage).
 
 % --- Carburant ---
@@ -1979,7 +1979,7 @@ composant_panne(pompe_carburant_defectueuse, pompe_carburant).
 controle(pompe_carburant_defectueuse, 'Mesurer la pression et le debit de carburant.').
 prevention(pompe_carburant_defectueuse, 'Changer le filtre a carburant regulierement.').
 piece(pompe_carburant_defectueuse, 'Pompe a carburant').
-cout(pompe_carburant_defectueuse, '200-500 EUR').  duree(pompe_carburant_defectueuse, '2 h').
+cout(pompe_carburant_defectueuse, '200-500 TND').  duree(pompe_carburant_defectueuse, '2 h').
 panne_associee(pompe_carburant_defectueuse, circuit_carburant_bouche).
 
 categorie_panne(fuite_carburant, carburant).
@@ -1987,7 +1987,7 @@ composant_panne(fuite_carburant, reservoir).
 controle(fuite_carburant, 'Mettre le circuit sous pression et localiser la fuite.').
 prevention(fuite_carburant, 'Controler les durites et les raccords.').
 piece(fuite_carburant, 'Durite et raccords').
-cout(fuite_carburant, '40-200 EUR').  duree(fuite_carburant, '1 h').
+cout(fuite_carburant, '40-200 TND').  duree(fuite_carburant, '1 h').
 panne_associee(fuite_carburant, prise_d_air_carburant).
 
 categorie_panne(probleme_consommation, carburant).
@@ -1996,7 +1996,7 @@ composant_panne(probleme_consommation, calculateur).
 controle(probleme_consommation, 'Lire les corrections de richesse et verifier la pression.').
 prevention(probleme_consommation, 'Entretenir le filtre a air et le filtre a carburant.').
 piece(probleme_consommation, 'Filtre a air').
-cout(probleme_consommation, '30-120 EUR').  duree(probleme_consommation, '45 min').
+cout(probleme_consommation, '30-120 TND').  duree(probleme_consommation, '45 min').
 panne_associee(probleme_consommation, sonde_lambda_defectueuse).
 
 categorie_panne(probleme_filtre_carburant, carburant).
@@ -2004,7 +2004,7 @@ composant_panne(probleme_filtre_carburant, filtre_carburant).
 controle(probleme_filtre_carburant, 'Mesurer la pression avant et apres le filtre.').
 prevention(probleme_filtre_carburant, 'Remplacer le filtre selon le kilometrage.').
 piece(probleme_filtre_carburant, 'Filtre a carburant').
-cout(probleme_filtre_carburant, '30-90 EUR').  duree(probleme_filtre_carburant, '45 min').
+cout(probleme_filtre_carburant, '30-90 TND').  duree(probleme_filtre_carburant, '45 min').
 panne_associee(probleme_filtre_carburant, circuit_carburant_bouche).
 
 categorie_panne(pompe_carburant_bruyante, carburant).
@@ -2012,7 +2012,7 @@ composant_panne(pompe_carburant_bruyante, pompe_carburant).
 controle(pompe_carburant_bruyante, 'Ecouter la pompe et mesurer le debit.').
 prevention(pompe_carburant_bruyante, 'Eviter de rouler avec un reservoir presque vide.').
 piece(pompe_carburant_bruyante, 'Pompe a carburant').
-cout(pompe_carburant_bruyante, '200-500 EUR').  duree(pompe_carburant_bruyante, '2 h').
+cout(pompe_carburant_bruyante, '200-500 TND').  duree(pompe_carburant_bruyante, '2 h').
 panne_associee(pompe_carburant_bruyante, injection_encrassee).
 
 categorie_panne(prise_d_air_carburant, carburant).
@@ -2020,7 +2020,7 @@ composant_panne(prise_d_air_carburant, durite_admission).
 controle(prise_d_air_carburant, 'Controler les raccords et le serrage des colliers.').
 prevention(prise_d_air_carburant, 'Remplacer les durites fissurees.').
 piece(prise_d_air_carburant, 'Durite et colliers').
-cout(prise_d_air_carburant, '30-120 EUR').  duree(prise_d_air_carburant, '1 h').
+cout(prise_d_air_carburant, '30-120 TND').  duree(prise_d_air_carburant, '1 h').
 panne_associee(prise_d_air_carburant, circuit_carburant_bouche).
 
 categorie_panne(injection_encrassee, carburant).
@@ -2028,7 +2028,7 @@ composant_panne(injection_encrassee, injecteurs).
 controle(injection_encrassee, 'Nettoyage aux ultrasons et test de debit.').
 prevention(injection_encrassee, 'Utiliser un additif adapte et un carburant de qualite.').
 piece(injection_encrassee, 'Joint d injecteur').
-cout(injection_encrassee, '120-400 EUR').  duree(injection_encrassee, '2 h 30').
+cout(injection_encrassee, '120-400 TND').  duree(injection_encrassee, '2 h 30').
 panne_associee(injection_encrassee, injecteurs_defectueux).
 
 categorie_panne(circuit_carburant_bouche, carburant).
@@ -2037,7 +2037,7 @@ composant_panne(circuit_carburant_bouche, reservoir).
 controle(circuit_carburant_bouche, 'Mesurer le debit et souffler le circuit.').
 prevention(circuit_carburant_bouche, 'Ne pas rouler avec un reservoir tres bas.').
 piece(circuit_carburant_bouche, 'Filtre a carburant').
-cout(circuit_carburant_bouche, '40-150 EUR').  duree(circuit_carburant_bouche, '1 h 30').
+cout(circuit_carburant_bouche, '40-150 TND').  duree(circuit_carburant_bouche, '1 h 30').
 panne_associee(circuit_carburant_bouche, pompe_carburant_defectueuse).
 
 % --- Admission et turbo ---
@@ -2047,7 +2047,7 @@ composant_panne(probleme_filtre_air, filtre_air).
 controle(probleme_filtre_air, 'Inspecter le filtre et mesurer la perte de charge.').
 prevention(probleme_filtre_air, 'Remplacer le filtre a air a chaque entretien.').
 piece(probleme_filtre_air, 'Filtre a air').
-cout(probleme_filtre_air, '20-60 EUR').  duree(probleme_filtre_air, '20 min').
+cout(probleme_filtre_air, '20-60 TND').  duree(probleme_filtre_air, '20 min').
 panne_associee(probleme_filtre_air, collecteur_admission_encrasse).
 
 categorie_panne(turbo_defectueux, admission).
@@ -2055,7 +2055,7 @@ composant_panne(turbo_defectueux, turbo).
 controle(turbo_defectueux, 'Mesurer la pression de suralimentation et le jeu d axe.').
 prevention(turbo_defectueux, 'Vidanger regulierement et laisser refroidir le turbo.').
 piece(turbo_defectueux, 'Turbocompresseur').
-cout(turbo_defectueux, '800-2000 EUR').  duree(turbo_defectueux, '6 h').
+cout(turbo_defectueux, '800-2000 TND').  duree(turbo_defectueux, '6 h').
 panne_associee(turbo_defectueux, circuit_suralimentation_perce).
 
 categorie_panne(durite_admission_percee, admission).
@@ -2063,7 +2063,7 @@ composant_panne(durite_admission_percee, durite_admission).
 controle(durite_admission_percee, 'Controler l étanchéité du circuit d admission.').
 prevention(durite_admission_percee, 'Remplacer les durites fissurees sans attendre.').
 piece(durite_admission_percee, 'Durite d admission').
-cout(durite_admission_percee, '40-150 EUR').  duree(durite_admission_percee, '45 min').
+cout(durite_admission_percee, '40-150 TND').  duree(durite_admission_percee, '45 min').
 panne_associee(durite_admission_percee, fuite_admission).
 
 categorie_panne(fuite_admission, admission).
@@ -2072,7 +2072,7 @@ composant_panne(fuite_admission, durite_admission).
 controle(fuite_admission, 'Test de fumee pour localiser la prise d air.').
 prevention(fuite_admission, 'Controler les joints d admission.').
 piece(fuite_admission, 'Joint d admission').
-cout(fuite_admission, '30-130 EUR').  duree(fuite_admission, '1 h').
+cout(fuite_admission, '30-130 TND').  duree(fuite_admission, '1 h').
 panne_associee(fuite_admission, durite_admission_percee).
 
 categorie_panne(vanne_egr_encrassee, admission).
@@ -2080,7 +2080,7 @@ composant_panne(vanne_egr_encrassee, vanne_egr).
 controle(vanne_egr_encrassee, 'Controler l ouverture de la vanne et son encrassement.').
 prevention(vanne_egr_encrassee, 'Rouler a regime soutenu regulierement.').
 piece(vanne_egr_encrassee, 'Vanne EGR').
-cout(vanne_egr_encrassee, '150-450 EUR').  duree(vanne_egr_encrassee, '2 h').
+cout(vanne_egr_encrassee, '150-450 TND').  duree(vanne_egr_encrassee, '2 h').
 panne_associee(vanne_egr_encrassee, collecteur_admission_encrasse).
 
 categorie_panne(collecteur_admission_encrasse, admission).
@@ -2088,7 +2088,7 @@ composant_panne(collecteur_admission_encrasse, collecteur_admission).
 controle(collecteur_admission_encrasse, 'Inspecter le collecteur et mesurer le debit d air.').
 prevention(collecteur_admission_encrasse, 'Entretenir le filtre a air et la vanne EGR.').
 piece(collecteur_admission_encrasse, 'Joint de collecteur').
-cout(collecteur_admission_encrasse, '80-250 EUR').  duree(collecteur_admission_encrasse, '3 h').
+cout(collecteur_admission_encrasse, '80-250 TND').  duree(collecteur_admission_encrasse, '3 h').
 panne_associee(collecteur_admission_encrasse, vanne_egr_encrassee).
 
 categorie_panne(circuit_suralimentation_perce, admission).
@@ -2097,7 +2097,7 @@ composant_panne(circuit_suralimentation_perce, durite_admission).
 controle(circuit_suralimentation_perce, 'Test d étanchéité sous pression du circuit.').
 prevention(circuit_suralimentation_perce, 'Controler les colliers et les durites.').
 piece(circuit_suralimentation_perce, 'Durite et colliers').
-cout(circuit_suralimentation_perce, '40-180 EUR').  duree(circuit_suralimentation_perce, '1 h').
+cout(circuit_suralimentation_perce, '40-180 TND').  duree(circuit_suralimentation_perce, '1 h').
 panne_associee(circuit_suralimentation_perce, turbo_defectueux).
 
 % --- Refroidissement ---
@@ -2107,7 +2107,7 @@ composant_panne(radiateur_defectueux, radiateur).
 controle(radiateur_defectueux, 'Test de mise en pression et inspection des ailettes.').
 prevention(radiateur_defectueux, 'Remplacer le liquide aux intervalles prevus.').
 piece(radiateur_defectueux, 'Radiateur').
-cout(radiateur_defectueux, '200-600 EUR').  duree(radiateur_defectueux, '3 h').
+cout(radiateur_defectueux, '200-600 TND').  duree(radiateur_defectueux, '3 h').
 panne_associee(radiateur_defectueux, fuite_durite_refroidissement).
 
 categorie_panne(thermostat_defectueux, refroidissement).
@@ -2115,7 +2115,7 @@ composant_panne(thermostat_defectueux, thermostat).
 controle(thermostat_defectueux, 'Controler l ouverture du thermostat a chaud.').
 prevention(thermostat_defectueux, 'Remplacer le liquide et le thermostat ensemble si besoin.').
 piece(thermostat_defectueux, 'Thermostat').
-cout(thermostat_defectueux, '60-200 EUR').  duree(thermostat_defectueux, '1 h 30').
+cout(thermostat_defectueux, '60-200 TND').  duree(thermostat_defectueux, '1 h 30').
 panne_associee(thermostat_defectueux, liquide_refroidissement_use).
 
 categorie_panne(ventilateur_defectueux, refroidissement).
@@ -2123,7 +2123,7 @@ composant_panne(ventilateur_defectueux, ventilateur).
 controle(ventilateur_defectueux, 'Tester le motoventilateur et son relais.').
 prevention(ventilateur_defectueux, 'Controler le fonctionnement du ventilateur en ete.').
 piece(ventilateur_defectueux, 'Motoventilateur').
-cout(ventilateur_defectueux, '150-400 EUR').  duree(ventilateur_defectueux, '1 h 30').
+cout(ventilateur_defectueux, '150-400 TND').  duree(ventilateur_defectueux, '1 h 30').
 panne_associee(ventilateur_defectueux, thermostat_defectueux).
 
 categorie_panne(pompe_eau_defectueuse, refroidissement).
@@ -2131,7 +2131,7 @@ composant_panne(pompe_eau_defectueuse, pompe_eau).
 controle(pompe_eau_defectueuse, 'Controler le jeu, la fuite et la courroie de pompe.').
 prevention(pompe_eau_defectueuse, 'Remplacer la pompe avec la distribution.').
 piece(pompe_eau_defectueuse, 'Pompe a eau').
-cout(pompe_eau_defectueuse, '150-400 EUR').  duree(pompe_eau_defectueuse, '3 h').
+cout(pompe_eau_defectueuse, '150-400 TND').  duree(pompe_eau_defectueuse, '3 h').
 panne_associee(pompe_eau_defectueuse, fuite_durite_refroidissement).
 
 categorie_panne(fuite_durite_refroidissement, refroidissement).
@@ -2139,7 +2139,7 @@ composant_panne(fuite_durite_refroidissement, durite_refroidissement).
 controle(fuite_durite_refroidissement, 'Test de pression du circuit de refroidissement.').
 prevention(fuite_durite_refroidissement, 'Controler les durites et les colliers.').
 piece(fuite_durite_refroidissement, 'Durite et colliers').
-cout(fuite_durite_refroidissement, '30-120 EUR').  duree(fuite_durite_refroidissement, '1 h').
+cout(fuite_durite_refroidissement, '30-120 TND').  duree(fuite_durite_refroidissement, '1 h').
 panne_associee(fuite_durite_refroidissement, radiateur_defectueux).
 
 categorie_panne(liquide_refroidissement_use, refroidissement).
@@ -2147,7 +2147,7 @@ composant_panne(liquide_refroidissement_use, radiateur).
 controle(liquide_refroidissement_use, 'Analyser le liquide et rincer le circuit.').
 prevention(liquide_refroidissement_use, 'Remplacer le liquide tous les 4 ans.').
 piece(liquide_refroidissement_use, 'Liquide de refroidissement').
-cout(liquide_refroidissement_use, '50-120 EUR').  duree(liquide_refroidissement_use, '1 h').
+cout(liquide_refroidissement_use, '50-120 TND').  duree(liquide_refroidissement_use, '1 h').
 panne_associee(liquide_refroidissement_use, thermostat_defectueux).
 
 categorie_panne(radiateur_chauffage_bouche, refroidissement).
@@ -2155,7 +2155,7 @@ composant_panne(radiateur_chauffage_bouche, radiateur_chauffage).
 controle(radiateur_chauffage_bouche, 'Controler le debit dans le radiateur de chauffage.').
 prevention(radiateur_chauffage_bouche, 'Remplacer le liquide et purger le circuit.').
 piece(radiateur_chauffage_bouche, 'Radiateur de chauffage').
-cout(radiateur_chauffage_bouche, '150-500 EUR').  duree(radiateur_chauffage_bouche, '4 h').
+cout(radiateur_chauffage_bouche, '150-500 TND').  duree(radiateur_chauffage_bouche, '4 h').
 panne_associee(radiateur_chauffage_bouche, liquide_refroidissement_use).
 
 categorie_panne(bouchon_radiateur_defectueux, refroidissement).
@@ -2163,7 +2163,7 @@ composant_panne(bouchon_radiateur_defectueux, bouchon_radiateur).
 controle(bouchon_radiateur_defectueux, 'Tester la pression d ouverture du bouchon.').
 prevention(bouchon_radiateur_defectueux, 'Remplacer le bouchon a chaque remplacement de radiateur.').
 piece(bouchon_radiateur_defectueux, 'Bouchon de radiateur').
-cout(bouchon_radiateur_defectueux, '10-40 EUR').  duree(bouchon_radiateur_defectueux, '15 min').
+cout(bouchon_radiateur_defectueux, '10-40 TND').  duree(bouchon_radiateur_defectueux, '15 min').
 panne_associee(bouchon_radiateur_defectueux, manque_liquide_refroidissement).
 
 categorie_panne(manque_liquide_refroidissement, refroidissement).
@@ -2171,7 +2171,7 @@ composant_panne(manque_liquide_refroidissement, radiateur).
 controle(manque_liquide_refroidissement, 'Completer puis rechercher la fuite sous pression.').
 prevention(manque_liquide_refroidissement, 'Controler le niveau a froid chaque mois.').
 piece(manque_liquide_refroidissement, 'Liquide de refroidissement').
-cout(manque_liquide_refroidissement, '20-80 EUR').  duree(manque_liquide_refroidissement, '30 min').
+cout(manque_liquide_refroidissement, '20-80 TND').  duree(manque_liquide_refroidissement, '30 min').
 panne_associee(manque_liquide_refroidissement, fuite_durite_refroidissement).
 
 % --- Freinage ---
@@ -2181,7 +2181,7 @@ composant_panne(plaquettes_usees, plaquettes_frein).
 controle(plaquettes_usees, 'Mesurer l epaisseur des plaquettes.').
 prevention(plaquettes_usees, 'Controler les freins a chaque revision.').
 piece(plaquettes_usees, 'Jeu de plaquettes').
-cout(plaquettes_usees, '80-250 EUR').  duree(plaquettes_usees, '1 h').
+cout(plaquettes_usees, '80-250 TND').  duree(plaquettes_usees, '1 h').
 panne_associee(plaquettes_usees, disques_frein_uses).
 
 categorie_panne(probleme_maitre_cylindre, freinage).
@@ -2189,7 +2189,7 @@ composant_panne(probleme_maitre_cylindre, maitre_cylindre).
 controle(probleme_maitre_cylindre, 'Test d étanchéité du maitre-cylindre.').
 prevention(probleme_maitre_cylindre, 'Remplacer le liquide de frein aux intervalles prevus.').
 piece(probleme_maitre_cylindre, 'Maitre-cylindre').
-cout(probleme_maitre_cylindre, '200-500 EUR').  duree(probleme_maitre_cylindre, '3 h').
+cout(probleme_maitre_cylindre, '200-500 TND').  duree(probleme_maitre_cylindre, '3 h').
 panne_associee(probleme_maitre_cylindre, liquide_frein_charge_d_eau).
 
 categorie_panne(fuite_circuit_freinage, freinage).
@@ -2198,7 +2198,7 @@ composant_panne(fuite_circuit_freinage, etrier_frein).
 controle(fuite_circuit_freinage, 'Inspecter les durites et les raccords sous pression.').
 prevention(fuite_circuit_freinage, 'Controler le niveau et l etat des flexibles.').
 piece(fuite_circuit_freinage, 'Flexible de frein').
-cout(fuite_circuit_freinage, '60-250 EUR').  duree(fuite_circuit_freinage, '2 h').
+cout(fuite_circuit_freinage, '60-250 TND').  duree(fuite_circuit_freinage, '2 h').
 panne_associee(fuite_circuit_freinage, cylindre_de_roue_fuyard).
 
 categorie_panne(disques_frein_uses, freinage).
@@ -2206,7 +2206,7 @@ composant_panne(disques_frein_uses, disques_frein).
 controle(disques_frein_uses, 'Mesurer l epaisseur et le voile des disques.').
 prevention(disques_frein_uses, 'Remplacer disques et plaquettes ensemble.').
 piece(disques_frein_uses, 'Jeu de disques').
-cout(disques_frein_uses, '150-450 EUR').  duree(disques_frein_uses, '2 h').
+cout(disques_frein_uses, '150-450 TND').  duree(disques_frein_uses, '2 h').
 panne_associee(disques_frein_uses, plaquettes_usees).
 
 categorie_panne(etrier_freine_bloque, freinage).
@@ -2214,7 +2214,7 @@ composant_panne(etrier_freine_bloque, etrier_frein).
 controle(etrier_freine_bloque, 'Controler le coulissement de l etrier et la temperature de roue.').
 prevention(etrier_freine_bloque, 'Graisser les guides a chaque changement de plaquettes.').
 piece(etrier_freine_bloque, 'Etrier de frein').
-cout(etrier_freine_bloque, '200-550 EUR').  duree(etrier_freine_bloque, '2 h 30').
+cout(etrier_freine_bloque, '200-550 TND').  duree(etrier_freine_bloque, '2 h 30').
 panne_associee(etrier_freine_bloque, disque_de_frein_voile).
 
 categorie_panne(assistance_freinage_defectueuse, freinage).
@@ -2222,7 +2222,7 @@ composant_panne(assistance_freinage_defectueuse, assistance_freinage).
 controle(assistance_freinage_defectueuse, 'Controler la pompe a vide et le mastervac.').
 prevention(assistance_freinage_defectueuse, 'Faire verifier l assistance des que la pedale durcit.').
 piece(assistance_freinage_defectueuse, 'Pompe a vide').
-cout(assistance_freinage_defectueuse, '250-700 EUR').  duree(assistance_freinage_defectueuse, '4 h').
+cout(assistance_freinage_defectueuse, '250-700 TND').  duree(assistance_freinage_defectueuse, '4 h').
 panne_associee(assistance_freinage_defectueuse, probleme_maitre_cylindre).
 
 categorie_panne(frein_a_main_mal_regle, freinage).
@@ -2230,7 +2230,7 @@ composant_panne(frein_a_main_mal_regle, frein_a_main).
 controle(frein_a_main_mal_regle, 'Controler la course du levier et l efficacite sur banc.').
 prevention(frein_a_main_mal_regle, 'Faire regler le frein a main a chaque revision.').
 piece(frein_a_main_mal_regle, 'Cables de frein a main').
-cout(frein_a_main_mal_regle, '50-180 EUR').  duree(frein_a_main_mal_regle, '1 h').
+cout(frein_a_main_mal_regle, '50-180 TND').  duree(frein_a_main_mal_regle, '1 h').
 panne_associee(frein_a_main_mal_regle, plaquettes_usees).
 
 categorie_panne(disque_de_frein_voile, freinage).
@@ -2238,7 +2238,7 @@ composant_panne(disque_de_frein_voile, disques_frein).
 controle(disque_de_frein_voile, 'Mesurer le voile des disques au comparateur.').
 prevention(disque_de_frein_voile, 'Eviter les freinages violents a chaud.').
 piece(disque_de_frein_voile, 'Jeu de disques').
-cout(disque_de_frein_voile, '150-450 EUR').  duree(disque_de_frein_voile, '2 h').
+cout(disque_de_frein_voile, '150-450 TND').  duree(disque_de_frein_voile, '2 h').
 panne_associee(disque_de_frein_voile, disques_frein_uses).
 
 categorie_panne(cylindre_de_roue_fuyard, freinage).
@@ -2246,7 +2246,7 @@ composant_panne(cylindre_de_roue_fuyard, cylindre_roue).
 controle(cylindre_de_roue_fuyard, 'Inspecter les cylindres de roue arriere.').
 prevention(cylindre_de_roue_fuyard, 'Remplacer le liquide de frein regulierement.').
 piece(cylindre_de_roue_fuyard, 'Cylindre de roue').
-cout(cylindre_de_roue_fuyard, '60-180 EUR').  duree(cylindre_de_roue_fuyard, '2 h').
+cout(cylindre_de_roue_fuyard, '60-180 TND').  duree(cylindre_de_roue_fuyard, '2 h').
 panne_associee(cylindre_de_roue_fuyard, fuite_circuit_freinage).
 
 categorie_panne(liquide_frein_charge_d_eau, freinage).
@@ -2254,7 +2254,7 @@ composant_panne(liquide_frein_charge_d_eau, maitre_cylindre).
 controle(liquide_frein_charge_d_eau, 'Mesurer le taux d humidite du liquide de frein.').
 prevention(liquide_frein_charge_d_eau, 'Remplacer le liquide de frein tous les 2 ans.').
 piece(liquide_frein_charge_d_eau, 'Liquide de frein').
-cout(liquide_frein_charge_d_eau, '50-120 EUR').  duree(liquide_frein_charge_d_eau, '1 h').
+cout(liquide_frein_charge_d_eau, '50-120 TND').  duree(liquide_frein_charge_d_eau, '1 h').
 panne_associee(liquide_frein_charge_d_eau, probleme_maitre_cylindre).
 
 % --- Transmission ---
@@ -2264,7 +2264,7 @@ composant_panne(embrayage_use, embrayage).
 controle(embrayage_use, 'Controler le point de patinage et l epaisseur du disque.').
 prevention(embrayage_use, 'Eviter de garder le pied sur la pedale d embrayage.').
 piece(embrayage_use, 'Kit d embrayage').
-cout(embrayage_use, '400-1000 EUR').  duree(embrayage_use, '5 h').
+cout(embrayage_use, '400-1000 TND').  duree(embrayage_use, '5 h').
 panne_associee(embrayage_use, butee_embrayage_use).
 
 categorie_panne(probleme_boite_vitesses, transmission).
@@ -2272,7 +2272,7 @@ composant_panne(probleme_boite_vitesses, boite_vitesses).
 controle(probleme_boite_vitesses, 'Controler le niveau d huile et les passages.').
 prevention(probleme_boite_vitesses, 'Remplacer l huile de boite aux intervalles prevus.').
 piece(probleme_boite_vitesses, 'Huile de boite').
-cout(probleme_boite_vitesses, '80-300 EUR').  duree(probleme_boite_vitesses, '1 h 30').
+cout(probleme_boite_vitesses, '80-300 TND').  duree(probleme_boite_vitesses, '1 h 30').
 panne_associee(probleme_boite_vitesses, bruit_boite_vitesses).
 
 categorie_panne(bruit_boite_vitesses, transmission).
@@ -2280,7 +2280,7 @@ composant_panne(bruit_boite_vitesses, boite_vitesses).
 controle(bruit_boite_vitesses, 'Ecouter la boite au ralenti et en charge.').
 prevention(bruit_boite_vitesses, 'Surveiller le niveau d huile de boite.').
 piece(bruit_boite_vitesses, 'Roulement de boite').
-cout(bruit_boite_vitesses, '500-1500 EUR').  duree(bruit_boite_vitesses, '8 h').
+cout(bruit_boite_vitesses, '500-1500 TND').  duree(bruit_boite_vitesses, '8 h').
 panne_associee(bruit_boite_vitesses, probleme_boite_vitesses).
 
 categorie_panne(fuite_boite_vitesses, transmission).
@@ -2288,7 +2288,7 @@ composant_panne(fuite_boite_vitesses, boite_vitesses).
 controle(fuite_boite_vitesses, 'Localiser la fuite et controler le niveau.').
 prevention(fuite_boite_vitesses, 'Controler les joints spi a chaque vidange.').
 piece(fuite_boite_vitesses, 'Joint spi').
-cout(fuite_boite_vitesses, '60-250 EUR').  duree(fuite_boite_vitesses, '2 h').
+cout(fuite_boite_vitesses, '60-250 TND').  duree(fuite_boite_vitesses, '2 h').
 panne_associee(fuite_boite_vitesses, bruit_boite_vitesses).
 
 categorie_panne(boite_automatique_patine, transmission).
@@ -2296,7 +2296,7 @@ composant_panne(boite_automatique_patine, boite_vitesses).
 controle(boite_automatique_patine, 'Lire les defauts et mesurer la pression hydraulique.').
 prevention(boite_automatique_patine, 'Remplacer l huile de boite automatique selon le preconise.').
 piece(boite_automatique_patine, 'Huile et crepine').
-cout(boite_automatique_patine, '150-500 EUR').  duree(boite_automatique_patine, '2 h').
+cout(boite_automatique_patine, '150-500 TND').  duree(boite_automatique_patine, '2 h').
 panne_associee(boite_automatique_patine, boite_automatique_defaillante).
 
 categorie_panne(cardan_use, transmission).
@@ -2304,7 +2304,7 @@ composant_panne(cardan_use, cardan).
 controle(cardan_use, 'Controler le jeu des joints homocinetiques.').
 prevention(cardan_use, 'Verifier les soufflets a chaque entretien.').
 piece(cardan_use, 'Cardan').
-cout(cardan_use, '200-500 EUR').  duree(cardan_use, '3 h').
+cout(cardan_use, '200-500 TND').  duree(cardan_use, '3 h').
 panne_associee(cardan_use, support_moteur_use).
 
 categorie_panne(butee_embrayage_use, transmission).
@@ -2312,7 +2312,7 @@ composant_panne(butee_embrayage_use, butee_embrayage).
 controle(butee_embrayage_use, 'Ecouter la butee pedale enfoncee.').
 prevention(butee_embrayage_use, 'Remplacer la butee avec le kit d embrayage.').
 piece(butee_embrayage_use, 'Butée d embrayage').
-cout(butee_embrayage_use, '200-600 EUR').  duree(butee_embrayage_use, '5 h').
+cout(butee_embrayage_use, '200-600 TND').  duree(butee_embrayage_use, '5 h').
 panne_associee(butee_embrayage_use, embrayage_use).
 
 categorie_panne(boite_automatique_defaillante, transmission).
@@ -2321,7 +2321,7 @@ composant_panne(boite_automatique_defaillante, calculateur).
 controle(boite_automatique_defaillante, 'Diagnostic electronique de la boite.').
 prevention(boite_automatique_defaillante, 'Entretien de l huile et du refroidisseur de boite.').
 piece(boite_automatique_defaillante, 'Calculateur de boite').
-cout(boite_automatique_defaillante, '400-1500 EUR').  duree(boite_automatique_defaillante, '4 h').
+cout(boite_automatique_defaillante, '400-1500 TND').  duree(boite_automatique_defaillante, '4 h').
 panne_associee(boite_automatique_defaillante, boite_automatique_patine).
 
 % --- Suspension ---
@@ -2331,7 +2331,7 @@ composant_panne(amortisseurs_uses, amortisseur).
 controle(amortisseurs_uses, 'Tester l amortissement et l étanchéité des amortisseurs.').
 prevention(amortisseurs_uses, 'Remplacer les amortisseurs par paire tous les 80000 km.').
 piece(amortisseurs_uses, 'Paire d amortisseurs').
-cout(amortisseurs_uses, '300-800 EUR').  duree(amortisseurs_uses, '4 h').
+cout(amortisseurs_uses, '300-800 TND').  duree(amortisseurs_uses, '4 h').
 panne_associee(amortisseurs_uses, amortisseur_fuyard).
 
 categorie_panne(amortisseur_fuyard, suspension).
@@ -2339,7 +2339,7 @@ composant_panne(amortisseur_fuyard, amortisseur).
 controle(amortisseur_fuyard, 'Inspecter les traces de fuite sur les corps d amortisseur.').
 prevention(amortisseur_fuyard, 'Controler les amortisseurs a chaque revision.').
 piece(amortisseur_fuyard, 'Amortisseur').
-cout(amortisseur_fuyard, '150-400 EUR').  duree(amortisseur_fuyard, '2 h').
+cout(amortisseur_fuyard, '150-400 TND').  duree(amortisseur_fuyard, '2 h').
 panne_associee(amortisseur_fuyard, amortisseurs_uses).
 
 categorie_panne(ressorts_affaisses, suspension).
@@ -2347,7 +2347,7 @@ composant_panne(ressorts_affaisses, ressort).
 controle(ressorts_affaisses, 'Mesurer la hauteur de caisse des deux cotes.').
 prevention(ressorts_affaisses, 'Eviter les surcharges repetees.').
 piece(ressorts_affaisses, 'Paire de ressorts').
-cout(ressorts_affaisses, '250-600 EUR').  duree(ressorts_affaisses, '4 h').
+cout(ressorts_affaisses, '250-600 TND').  duree(ressorts_affaisses, '4 h').
 panne_associee(ressorts_affaisses, amortisseurs_uses).
 
 categorie_panne(rotules_usees, suspension).
@@ -2355,7 +2355,7 @@ composant_panne(rotules_usees, rotule).
 controle(rotules_usees, 'Controler le jeu des rotules de suspension.').
 prevention(rotules_usees, 'Remplacer les rotules des qu un jeu apparait.').
 piece(rotules_usees, 'Rotule de suspension').
-cout(rotules_usees, '100-300 EUR').  duree(rotules_usees, '3 h').
+cout(rotules_usees, '100-300 TND').  duree(rotules_usees, '3 h').
 panne_associee(rotules_usees, bras_de_suspension_use).
 
 categorie_panne(silent_blocs_uses, suspension).
@@ -2363,7 +2363,7 @@ composant_panne(silent_blocs_uses, silent_bloc).
 controle(silent_blocs_uses, 'Controler le jeu et l etat des silent blocs.').
 prevention(silent_blocs_uses, 'Eviter les chocs et les routes degradees a vive allure.').
 piece(silent_blocs_uses, 'Silent blocs').
-cout(silent_blocs_uses, '80-300 EUR').  duree(silent_blocs_uses, '3 h').
+cout(silent_blocs_uses, '80-300 TND').  duree(silent_blocs_uses, '3 h').
 panne_associee(silent_blocs_uses, barre_stabilisatrice_defectueuse).
 
 categorie_panne(usure_pneus_anormale, suspension).
@@ -2371,7 +2371,7 @@ composant_panne(usure_pneus_anormale, pneu).
 controle(usure_pneus_anormale, 'Controler la geometrie et la pression des pneus.').
 prevention(usure_pneus_anormale, 'Verifier la pression des pneus chaque mois.').
 piece(usure_pneus_anormale, 'Pneus').
-cout(usure_pneus_anormale, '200-600 EUR').  duree(usure_pneus_anormale, '2 h').
+cout(usure_pneus_anormale, '200-600 TND').  duree(usure_pneus_anormale, '2 h').
 panne_associee(usure_pneus_anormale, geometrie_a_regler).
 
 categorie_panne(barre_stabilisatrice_defectueuse, suspension).
@@ -2379,7 +2379,7 @@ composant_panne(barre_stabilisatrice_defectueuse, barre_stabilisatrice).
 controle(barre_stabilisatrice_defectueuse, 'Controler les biellettes et les silent blocs de barre.').
 prevention(barre_stabilisatrice_defectueuse, 'Remplacer les biellettes des qu elles claquent.').
 piece(barre_stabilisatrice_defectueuse, 'Biellettes de barre').
-cout(barre_stabilisatrice_defectueuse, '60-200 EUR').  duree(barre_stabilisatrice_defectueuse, '1 h 30').
+cout(barre_stabilisatrice_defectueuse, '60-200 TND').  duree(barre_stabilisatrice_defectueuse, '1 h 30').
 panne_associee(barre_stabilisatrice_defectueuse, silent_blocs_uses).
 
 categorie_panne(bras_de_suspension_use, suspension).
@@ -2387,7 +2387,7 @@ composant_panne(bras_de_suspension_use, bras_suspension).
 controle(bras_de_suspension_use, 'Controler le jeu du bras et ses silent blocs.').
 prevention(bras_de_suspension_use, 'Controler le train avant a chaque revision.').
 piece(bras_de_suspension_use, 'Bras de suspension').
-cout(bras_de_suspension_use, '200-500 EUR').  duree(bras_de_suspension_use, '4 h').
+cout(bras_de_suspension_use, '200-500 TND').  duree(bras_de_suspension_use, '4 h').
 panne_associee(bras_de_suspension_use, rotules_usees).
 
 % --- Direction ---
@@ -2397,7 +2397,7 @@ composant_panne(cremaillere_de_direction_fuyarde, cremaillere_direction).
 controle(cremaillere_de_direction_fuyarde, 'Localiser la fuite et controler le jeu de cremaillere.').
 prevention(cremaillere_de_direction_fuyarde, 'Controler le niveau de liquide de direction.').
 piece(cremaillere_de_direction_fuyarde, 'Cremaillere de direction').
-cout(cremaillere_de_direction_fuyarde, '500-1200 EUR').  duree(cremaillere_de_direction_fuyarde, '5 h').
+cout(cremaillere_de_direction_fuyarde, '500-1200 TND').  duree(cremaillere_de_direction_fuyarde, '5 h').
 panne_associee(cremaillere_de_direction_fuyarde, direction_assistee_defaillante).
 
 categorie_panne(direction_assistee_defaillante, direction).
@@ -2405,7 +2405,7 @@ composant_panne(direction_assistee_defaillante, direction_assistee).
 controle(direction_assistee_defaillante, 'Mesurer la pression de la pompe de direction.').
 prevention(direction_assistee_defaillante, 'Controler la courroie et le niveau de liquide.').
 piece(direction_assistee_defaillante, 'Pompe de direction assistee').
-cout(direction_assistee_defaillante, '300-800 EUR').  duree(direction_assistee_defaillante, '3 h').
+cout(direction_assistee_defaillante, '300-800 TND').  duree(direction_assistee_defaillante, '3 h').
 panne_associee(direction_assistee_defaillante, cremaillere_de_direction_fuyarde).
 
 categorie_panne(rotules_de_direction_usees, direction).
@@ -2413,7 +2413,7 @@ composant_panne(rotules_de_direction_usees, rotule).
 controle(rotules_de_direction_usees, 'Controler le jeu des rotules de direction.').
 prevention(rotules_de_direction_usees, 'Faire controler le train avant regulierement.').
 piece(rotules_de_direction_usees, 'Rotules de direction').
-cout(rotules_de_direction_usees, '100-300 EUR').  duree(rotules_de_direction_usees, '2 h').
+cout(rotules_de_direction_usees, '100-300 TND').  duree(rotules_de_direction_usees, '2 h').
 panne_associee(rotules_de_direction_usees, geometrie_a_regler).
 
 categorie_panne(colonne_de_direction_use, direction).
@@ -2421,7 +2421,7 @@ composant_panne(colonne_de_direction_use, colonne_direction).
 controle(colonne_de_direction_use, 'Controler le jeu et les fixations de colonne.').
 prevention(colonne_de_direction_use, 'Eviter les chocs sur le volant.').
 piece(colonne_de_direction_use, 'Colonne de direction').
-cout(colonne_de_direction_use, '300-800 EUR').  duree(colonne_de_direction_use, '4 h').
+cout(colonne_de_direction_use, '300-800 TND').  duree(colonne_de_direction_use, '4 h').
 panne_associee(colonne_de_direction_use, rotules_de_direction_usees).
 
 categorie_panne(geometrie_a_regler, direction).
@@ -2429,7 +2429,7 @@ composant_panne(geometrie_a_regler, pneu).
 controle(geometrie_a_regler, 'Mesurer le parallelisme et le carrossage.').
 prevention(geometrie_a_regler, 'Ne pas heurter les trottoirs et controler apres un choc.').
 piece(geometrie_a_regler, 'Aucune piece').
-cout(geometrie_a_regler, '60-150 EUR').  duree(geometrie_a_regler, '1 h').
+cout(geometrie_a_regler, '60-150 TND').  duree(geometrie_a_regler, '1 h').
 panne_associee(geometrie_a_regler, usure_pneus_anormale).
 
 % --- Echappement et depollution ---
@@ -2439,7 +2439,7 @@ composant_panne(fuite_echappement, circuit_echappement).
 controle(fuite_echappement, 'Localiser la fuite et controler les joints.').
 prevention(fuite_echappement, 'Controler la ligne a chaque revision.').
 piece(fuite_echappement, 'Joint d echappement').
-cout(fuite_echappement, '30-150 EUR').  duree(fuite_echappement, '1 h').
+cout(fuite_echappement, '30-150 TND').  duree(fuite_echappement, '1 h').
 panne_associee(fuite_echappement, silencieux_perce).
 
 categorie_panne(catalyseur_defectueux, echappement).
@@ -2447,7 +2447,7 @@ composant_panne(catalyseur_defectueux, catalyseur).
 controle(catalyseur_defectueux, 'Mesurer la contre-pression et les valeurs de sonde.').
 prevention(catalyseur_defectueux, 'Corriger les defauts moteur sans attendre.').
 piece(catalyseur_defectueux, 'Catalyseur').
-cout(catalyseur_defectueux, '400-1200 EUR').  duree(catalyseur_defectueux, '3 h').
+cout(catalyseur_defectueux, '400-1200 TND').  duree(catalyseur_defectueux, '3 h').
 panne_associee(catalyseur_defectueux, sonde_lambda_defectueuse).
 
 categorie_panne(sonde_lambda_defectueuse, echappement).
@@ -2455,7 +2455,7 @@ composant_panne(sonde_lambda_defectueuse, sonde_lambda).
 controle(sonde_lambda_defectueuse, 'Analyser le signal de la sonde lambda.').
 prevention(sonde_lambda_defectueuse, 'Remplacer la sonde selon le preconise.').
 piece(sonde_lambda_defectueuse, 'Sonde lambda').
-cout(sonde_lambda_defectueuse, '100-300 EUR').  duree(sonde_lambda_defectueuse, '1 h').
+cout(sonde_lambda_defectueuse, '100-300 TND').  duree(sonde_lambda_defectueuse, '1 h').
 panne_associee(sonde_lambda_defectueuse, catalyseur_defectueux).
 
 categorie_panne(filtre_a_particules_bouche, echappement).
@@ -2463,7 +2463,7 @@ composant_panne(filtre_a_particules_bouche, filtre_particules).
 controle(filtre_a_particules_bouche, 'Mesurer la charge du filtre et lancer une regeneration.').
 prevention(filtre_a_particules_bouche, 'Rouler regulierement sur route pour regenerer le filtre.').
 piece(filtre_a_particules_bouche, 'Filtre a particules').
-cout(filtre_a_particules_bouche, '600-1800 EUR').  duree(filtre_a_particules_bouche, '4 h').
+cout(filtre_a_particules_bouche, '600-1800 TND').  duree(filtre_a_particules_bouche, '4 h').
 panne_associee(filtre_a_particules_bouche, vanne_egr_encrassee).
 
 categorie_panne(silencieux_perce, echappement).
@@ -2471,7 +2471,7 @@ composant_panne(silencieux_perce, silencieux).
 controle(silencieux_perce, 'Inspecter le silencieux et ses fixations.').
 prevention(silencieux_perce, 'Remplacer le silencieux des qu il perce.').
 piece(silencieux_perce, 'Silencieux').
-cout(silencieux_perce, '120-400 EUR').  duree(silencieux_perce, '2 h').
+cout(silencieux_perce, '120-400 TND').  duree(silencieux_perce, '2 h').
 panne_associee(silencieux_perce, fuite_echappement).
 
 categorie_panne(circuit_depollution_defectueux, echappement).
@@ -2480,7 +2480,7 @@ composant_panne(circuit_depollution_defectueux, sonde_lambda).
 controle(circuit_depollution_defectueux, 'Lire les defauts et controler la chaine de depollution.').
 prevention(circuit_depollution_defectueux, 'Entretenir le moteur et utiliser le carburant preconise.').
 piece(circuit_depollution_defectueux, 'Sonde ou catalyseur').
-cout(circuit_depollution_defectueux, '150-800 EUR').  duree(circuit_depollution_defectueux, '2 h').
+cout(circuit_depollution_defectueux, '150-800 TND').  duree(circuit_depollution_defectueux, '2 h').
 panne_associee(circuit_depollution_defectueux, catalyseur_defectueux).
 
 categorie_panne(echappement_obstrue, echappement).
@@ -2489,7 +2489,7 @@ composant_panne(echappement_obstrue, filtre_particules).
 controle(echappement_obstrue, 'Mesurer la contre-pression dans la ligne.').
 prevention(echappement_obstrue, 'Traiter les defauts de combustion rapidement.').
 piece(echappement_obstrue, 'Troncon d echappement').
-cout(echappement_obstrue, '150-600 EUR').  duree(echappement_obstrue, '2 h').
+cout(echappement_obstrue, '150-600 TND').  duree(echappement_obstrue, '2 h').
 panne_associee(echappement_obstrue, filtre_a_particules_bouche).
 
 % --- Climatisation ---
@@ -2499,7 +2499,7 @@ composant_panne(recharge_gaz_clim, circuit_clim).
 controle(recharge_gaz_clim, 'Controler l étanchéité puis recharger le circuit.').
 prevention(recharge_gaz_clim, 'Faire tourner la climatisation regulierement.').
 piece(recharge_gaz_clim, 'Gaz refrigerant').
-cout(recharge_gaz_clim, '80-200 EUR').  duree(recharge_gaz_clim, '1 h').
+cout(recharge_gaz_clim, '80-200 TND').  duree(recharge_gaz_clim, '1 h').
 panne_associee(recharge_gaz_clim, fuite_gaz_climatisation).
 
 categorie_panne(fuite_gaz_climatisation, climatisation).
@@ -2507,7 +2507,7 @@ composant_panne(fuite_gaz_climatisation, circuit_clim).
 controle(fuite_gaz_climatisation, 'Rechercher la fuite au traceur UV.').
 prevention(fuite_gaz_climatisation, 'Utiliser la climatisation au moins une fois par mois.').
 piece(fuite_gaz_climatisation, 'Joint et gaz').
-cout(fuite_gaz_climatisation, '120-350 EUR').  duree(fuite_gaz_climatisation, '2 h').
+cout(fuite_gaz_climatisation, '120-350 TND').  duree(fuite_gaz_climatisation, '2 h').
 panne_associee(fuite_gaz_climatisation, recharge_gaz_clim).
 
 categorie_panne(compresseur_clim_defectueux, climatisation).
@@ -2515,7 +2515,7 @@ composant_panne(compresseur_clim_defectueux, compresseur_clim).
 controle(compresseur_clim_defectueux, 'Controler l embrayage et la pression du compresseur.').
 prevention(compresseur_clim_defectueux, 'Ne pas laisser la climatisation inactive trop longtemps.').
 piece(compresseur_clim_defectueux, 'Compresseur de climatisation').
-cout(compresseur_clim_defectueux, '500-1200 EUR').  duree(compresseur_clim_defectueux, '3 h').
+cout(compresseur_clim_defectueux, '500-1200 TND').  duree(compresseur_clim_defectueux, '3 h').
 panne_associee(compresseur_clim_defectueux, recharge_gaz_clim).
 
 categorie_panne(filtre_habitacle_encrasse, climatisation).
@@ -2523,7 +2523,7 @@ composant_panne(filtre_habitacle_encrasse, filtre_habitacle).
 controle(filtre_habitacle_encrasse, 'Inspecter le filtre d habitacle.').
 prevention(filtre_habitacle_encrasse, 'Remplacer le filtre d habitacle chaque annee.').
 piece(filtre_habitacle_encrasse, 'Filtre d habitacle').
-cout(filtre_habitacle_encrasse, '25-70 EUR').  duree(filtre_habitacle_encrasse, '20 min').
+cout(filtre_habitacle_encrasse, '25-70 TND').  duree(filtre_habitacle_encrasse, '20 min').
 panne_associee(filtre_habitacle_encrasse, evaporateur_encrasse).
 
 categorie_panne(evaporateur_encrasse, climatisation).
@@ -2531,7 +2531,7 @@ composant_panne(evaporateur_encrasse, evaporateur).
 controle(evaporateur_encrasse, 'Controler l etat et l odeur de l evaporateur.').
 prevention(evaporateur_encrasse, 'Nettoyer le circuit de climatisation chaque annee.').
 piece(evaporateur_encrasse, 'Nettoyant de circuit').
-cout(evaporateur_encrasse, '60-180 EUR').  duree(evaporateur_encrasse, '1 h 30').
+cout(evaporateur_encrasse, '60-180 TND').  duree(evaporateur_encrasse, '1 h 30').
 panne_associee(evaporateur_encrasse, filtre_habitacle_encrasse).
 
 % --- Electronique et aide a la conduite ---
@@ -2541,7 +2541,7 @@ composant_panne(capteur_abs_defectueux, capteur_abs).
 controle(capteur_abs_defectueux, 'Lire les defauts et controler le signal des capteurs de roue.').
 prevention(capteur_abs_defectueux, 'Nettoyer les capteurs et verifier les faisceaux.').
 piece(capteur_abs_defectueux, 'Capteur ABS').
-cout(capteur_abs_defectueux, '80-250 EUR').  duree(capteur_abs_defectueux, '1 h 30').
+cout(capteur_abs_defectueux, '80-250 TND').  duree(capteur_abs_defectueux, '1 h 30').
 panne_associee(capteur_abs_defectueux, capteur_esp_defectueux).
 
 categorie_panne(calculateur_airbag_defaillant, electronique).
@@ -2549,7 +2549,7 @@ composant_panne(calculateur_airbag_defaillant, calculateur_airbag).
 controle(calculateur_airbag_defaillant, 'Lire les defauts airbag et controler les connecteurs.').
 prevention(calculateur_airbag_defaillant, 'Ne jamais debrancher un airbag sous tension.').
 piece(calculateur_airbag_defaillant, 'Calculateur airbag').
-cout(calculateur_airbag_defaillant, '300-900 EUR').  duree(calculateur_airbag_defaillant, '2 h').
+cout(calculateur_airbag_defaillant, '300-900 TND').  duree(calculateur_airbag_defaillant, '2 h').
 panne_associee(calculateur_airbag_defaillant, combine_instrument_defaillant).
 
 categorie_panne(capteur_esp_defectueux, electronique).
@@ -2557,7 +2557,7 @@ composant_panne(capteur_esp_defectueux, capteur_esp).
 controle(capteur_esp_defectueux, 'Controler les capteurs de lacet et d angle volant.').
 prevention(capteur_esp_defectueux, 'Faire recalibrer le systeme apres intervention.').
 piece(capteur_esp_defectueux, 'Capteur ESP').
-cout(capteur_esp_defectueux, '150-400 EUR').  duree(capteur_esp_defectueux, '2 h').
+cout(capteur_esp_defectueux, '150-400 TND').  duree(capteur_esp_defectueux, '2 h').
 panne_associee(capteur_esp_defectueux, capteur_abs_defectueux).
 
 categorie_panne(combine_instrument_defaillant, electronique).
@@ -2565,7 +2565,7 @@ composant_panne(combine_instrument_defaillant, combine_instrument).
 controle(combine_instrument_defaillant, 'Controler l alimentation et les soudures du combine.').
 prevention(combine_instrument_defaillant, 'Eviter les variations de tension.').
 piece(combine_instrument_defaillant, 'Combine d instruments').
-cout(combine_instrument_defaillant, '300-1000 EUR').  duree(combine_instrument_defaillant, '3 h').
+cout(combine_instrument_defaillant, '300-1000 TND').  duree(combine_instrument_defaillant, '3 h').
 panne_associee(combine_instrument_defaillant, radar_aide_conduite_defaillant).
 
 categorie_panne(antidemarrage_defaillant, electronique).
@@ -2573,7 +2573,7 @@ composant_panne(antidemarrage_defaillant, antidemarrage).
 controle(antidemarrage_defaillant, 'Controler l antenne et reprogrammer les cles.').
 prevention(antidemarrage_defaillant, 'Ne pas utiliser de cle non adaptee.').
 piece(antidemarrage_defaillant, 'Antenne antidemarrage').
-cout(antidemarrage_defaillant, '100-400 EUR').  duree(antidemarrage_defaillant, '1 h 30').
+cout(antidemarrage_defaillant, '100-400 TND').  duree(antidemarrage_defaillant, '1 h 30').
 panne_associee(antidemarrage_defaillant, combine_instrument_defaillant).
 
 categorie_panne(radar_aide_conduite_defaillant, electronique).
@@ -2581,7 +2581,7 @@ composant_panne(radar_aide_conduite_defaillant, radar_aide_conduite).
 controle(radar_aide_conduite_defaillant, 'Nettoyer le radar et lancer un recalibrage.').
 prevention(radar_aide_conduite_defaillant, 'Maintenir le pare-chocs et le radar propres.').
 piece(radar_aide_conduite_defaillant, 'Radar').
-cout(radar_aide_conduite_defaillant, '300-900 EUR').  duree(radar_aide_conduite_defaillant, '2 h').
+cout(radar_aide_conduite_defaillant, '300-900 TND').  duree(radar_aide_conduite_defaillant, '2 h').
 panne_associee(radar_aide_conduite_defaillant, capteur_esp_defectueux).
 
 % ============================================================================
